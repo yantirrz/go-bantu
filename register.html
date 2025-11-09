@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar | Go Bantu</title>
+    <link rel="stylesheet" href="style/loginregister.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- BAGIAN KIRI - Form Daftar -->
+      <div class="form-section">
+        <a href="#" onclick="history.back(); return false;">
+          <img src="assets/logo/svg/maki_arrow.svg" alt="Logo" class="logo" />
+        </a>
+        <h1>Daftar</h1>
+
+        <form>
+          <!-- Input nama -->
+          <label>Nama</label>
+          <input type="text" placeholder="Masukkan nama lengkap" required />
+
+          <!-- Input email -->
+          <label>Email</label>
+          <input type="email" placeholder="Masukkan email" required />
+
+          <!-- Input kata sandi -->
+          <label>Kata sandi</label>
+          <div class="password-field">
+            <input type="password" placeholder="Buat kata sandi" required />
+            <span class="show-pass"><img src="assets/logo/solar_eye-outline.png" class="eyes" alt="" /></span>
+          </div>
+
+          <p class="switch-text">Sudah punya akun? <a href="login.html">Masuk</a></p>
+
+          <button type="submit" class="main-btn">Daftar</button>
+
+          <div class="divider">
+            <span>Atau lanjutkan</span>
+          </div>
+
+          <button type="button" class="google-btn" onclick="window.location.href='setelah-login/index2.html'">
+            <img src="assets/logo/google.png" alt="Google logo" />
+            Daftar dengan Google
+          </button>
+        </form>
+      </div>
+
+      <!-- BAGIAN KANAN - Visual Hero -->
+      <div class="hero-section">
+        <div class="hero-card">
+          <img src="assets/photos/login.png" alt="Orang memegang ponsel" />
+        </div>
+        <p class="logo-text">🤝 Go Bantu</p>
+      </div>
+    </div>
+  </body>
+</html>

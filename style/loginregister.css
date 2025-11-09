@@ -1,0 +1,230 @@
+/* ===============================
+   GLOBAL STYLING
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+}
+
+/* ===============================
+   CONTAINER (2 Kolom: Form + Hero)
+================================ */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===============================
+   BAGIAN FORM (Kiri)
+================================ */
+.form-section {
+  flex: 1;
+  padding: 3rem 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  background-color: yelow;
+}
+
+h1 {
+  padding-top: 50px;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+label {
+  font-weight: 500;
+  margin-top: 2rem;
+}
+
+input {
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.eyes {
+  padding-top: 5px;
+  width: 30px;
+}
+
+img .google {
+  width: 10px;
+  height: 10px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.show-pass {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #000;
+}
+
+.main-btn {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 2rem 0;
+  color: #555;
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #000;
+}
+.divider span {
+  padding: 0 1rem;
+}
+
+.google-btn {
+  width:100%;
+  display: flex; /* agar logo dan teks sejajar */
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* jarak antara logo dan teks */
+  background-color: #ffffff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s; /* animasi halus saat hover */
+}
+
+/* Saat mouse diarahkan */
+.google-btn:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Logo di dalam tombol */
+.google-btn img {
+  width: 20px; /* ukuran logo kecil */
+  height: 20px;
+}
+
+.switch-text {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.switch-text a {
+  color: #000;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ===============================
+   BAGIAN HERO (Kanan)
+================================ */
+.hero-section {
+  flex: 1;
+  background: linear-gradient(145deg, #f35422 50%, #005826 50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero-card {
+  border-radius: 20px;
+  padding: 1rem 2rem;
+  text-align: center;
+  transform: rotate(-3deg);
+}
+
+.hero-text {
+  background: #005826;
+  color: #fff;
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.hero-card img {
+  width: 550px;
+  height: auto;
+}
+
+.logo-text {
+  position: absolute;
+  bottom: 2rem;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .form-section {
+    padding: 2rem;
+  }
+
+  .hero-section {
+    min-height: 300px;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .hero-card img {
+    width: 480px;
+  }
+}

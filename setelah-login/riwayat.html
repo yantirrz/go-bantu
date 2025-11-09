@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riwayat Order - Go Bantu</title>
+    <link rel="stylesheet" href="../style/riwayat.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav-wrapper">
+          <!-- Logo kiri -->
+          <div class="logo-wrapper">
+            <img src="../assets/logo/logo.png" alt="logo Go Bantu" />
+            <h3>Go Bantu</h3>
+          </div>
+
+          <!-- Tombol hamburger (muncul di HP) -->
+          <div class="hamburger" id="hamburger">
+            <img src="../assets/logo/pajamas_hamburger.png" class="pajamas-hamburger" alt="" srcset="" />
+          </div>
+
+          <!-- Menu tengah -->
+          <div class="nav-list" id="nav-menu">
+            <ul>
+              <li><a href="index2.html">Beranda</a></li>
+              <li><a href="#tentang-kami">Tentang Kami</a></li>
+              <li><a href="layanan2.html">Layanan</a></li>
+              <li><a href="tracker.html">Tracker</a></li>
+              <li><a href="review.html">Review</a></li>
+              <li><a href="riwayat.html">Riwayat</a></li>
+            </ul>
+          </div>
+
+          <!-- Tombol login kanan -->
+          <button type="button" class="login-btn" onclick="window.location.href='../index.html'">Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Konten -->
+    <main class="container">
+      <h2 class="page-title">Riwayat Order</h2>
+
+      <div class="order-card">
+        <img src="../assets/photos/mengubur-bangkai-hewan.png" alt="Jasa 1" />
+        <div class="order-info">
+          <h3>Mengubur bangkai hewan</h3>
+          <p>Bantu kamu untuk mengubur bangkai hewan.</p>
+          <p><strong>Start From</strong><br />Rp 20.000,-</p>
+        </div>
+        <button class="review-btn">Review</button>
+      </div>
+
+      <div class="order-card">
+        <img src="../assets/photos/mengantar-menjemput.png" alt="Jasa 2" />
+        <div class="order-info">
+          <h3>Mengantar dan menjemput</h3>
+          <p>Mengantar kamu dan menjemput kamu dengan aman.</p>
+          <p><strong>Start From</strong><br />Rp 20.000,-</p>
+        </div>
+        <button class="review-btn">Review</button>
+      </div>
+
+      <div class="order-card">
+        <img src="../assets/photos/mengangkut-barang.png" alt="Jasa 3" />
+        <div class="order-info">
+          <h3>Mengangkut barang</h3>
+          <p>Pindahan? Tenang ada mitra kami yang siap untuk membantu.</p>
+          <p><strong>Start From</strong><br />Rp 20.000,-</p>
+        </div>
+        <button class="review-btn">Review</button>
+      </div>
+    </main>
+    <script>
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('nav-menu');
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('show');
+      });
+    </script>
+  </body>
+</html>

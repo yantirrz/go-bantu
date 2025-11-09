@@ -1,0 +1,259 @@
+body {
+  font-family: Poppins;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+nav {
+  background-color: yellow;
+  height: 4rem;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2); /* transparan 20% */
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+.nav-wrapper {
+  width: 90%;
+  height: 4rem;
+  margin: auto;
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  justify-content: space-between; /* bagi ruang kiri - tengah - kanan */
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-wrapper img {
+  width: 50px;
+  height: 50px;
+}
+.nav-list {
+  background-color: #f5f5f5;
+  padding: 5px 15px;
+  border-radius: 30px;
+}
+
+.nav-list ul {
+  list-style: none; /* Hilangkan bullets */
+  margin: 0; /* Hilangkan jarak default */
+  padding: 0; /* Hilangkan padding bawaan */
+  display: flex; /*  supaya menu sejajar horizontal */
+  gap: 20px; /* jarak antar menu */
+}
+
+.nav-list a {
+  text-decoration: none; /* Hilangkan garis bawah */
+  color: black; /* Warna teks */
+}
+
+/* button */
+button {
+  width: 152px;
+  height: 42px;
+  background-color: black;
+  color: white;
+  border: none; /* hilangkan garis tepi default */
+  border-radius: 30px; /* sudut agak tumpul */
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer; /* ubah kursor jadi tangan */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* ========== RESPONSIVE NAVBAR ========== */
+
+/* Tombol hamburger (disembunyikan di desktop) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Aktifkan animasi hamburger jadi X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ----------- UNTUK TABLET & HP ----------- */
+@media (max-width: 768px) {
+  .nav-wrapper {
+    gap: 0;
+  }
+
+  /* Sembunyikan menu default */
+  .nav-list {
+    display: none;
+    position: absolute;
+    top: 4rem;
+    right: 0;
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .nav-list ul {
+    flex-direction: column; /* ubah vertikal */
+    gap: 15px;
+  }
+
+  .nav-list.show {
+    display: block; /* tampilkan saat aktif */
+  }
+
+  /* Tampilkan tombol hamburger */
+  .hamburger {
+    display: flex;
+    width: 50px;
+  }
+
+  /* Sembunyikan tombol login sementara di HP */
+  .login-btn {
+    display: none;
+  }
+}
+
+
+/* ===============================
+   BREADCRUMB
+================================ */
+.breadcrumb {
+  margin: 1rem 3rem;
+  font-size: 0.9rem;
+}
+.breadcrumb a {
+  color: #000;
+  text-decoration: none;
+}
+.breadcrumb span {
+  color: #666;
+}
+
+/* ===============================
+   PAGE TITLE
+================================ */
+.page-title {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+/* ===============================
+   GRID CARD LAYANAN
+================================ */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 0 3rem 3rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  transition: 0.2s;
+}
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+}
+.card-content h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+.card-content p {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+.price-title {
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+.price {
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.btn-orange {
+  background: #f35422;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 0;
+  width: 100%;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn-orange:hover {
+  background: #d9471b;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1024px) {
+  .service-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+  .breadcrumb, .page-title {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    text-align: center;
+  }
+
+  .page-title {
+     margin-top: 5rem;
+  }
+}

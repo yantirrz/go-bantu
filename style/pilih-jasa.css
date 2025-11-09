@@ -1,0 +1,315 @@
+/* === RESET DASAR === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #000;
+  padding-top: 80px;
+}
+
+nav {
+  background-color: yellow;
+  height: 4rem;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2); /* transparan 20% */
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+.nav-wrapper {
+  width: 90%;
+  height: 4rem;
+  margin: auto;
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  justify-content: space-between; /* bagi ruang kiri - tengah - kanan */
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-wrapper img {
+  width: 50px;
+  height: 50px;
+}
+.nav-list {
+  background-color: #f5f5f5;
+  padding: 5px 15px;
+  border-radius: 30px;
+}
+
+.nav-list ul {
+  list-style: none; /* Hilangkan bullets */
+  margin: 0; /* Hilangkan jarak default */
+  padding: 0; /* Hilangkan padding bawaan */
+  display: flex; /*  supaya menu sejajar horizontal */
+  gap: 20px; /* jarak antar menu */
+}
+
+.nav-list a {
+  text-decoration: none; /* Hilangkan garis bawah */
+  color: black; /* Warna teks */
+}
+
+/* button */
+button {
+  width: 152px;
+  height: 42px;
+  background-color: black;
+  color: white;
+  border: none; /* hilangkan garis tepi default */
+  border-radius: 30px; /* sudut agak tumpul */
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer; /* ubah kursor jadi tangan */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* ========== RESPONSIVE NAVBAR ========== */
+
+/* Tombol hamburger (disembunyikan di desktop) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Aktifkan animasi hamburger jadi X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ----------- UNTUK TABLET & HP ----------- */
+@media (max-width: 768px) {
+  .nav-wrapper {
+    gap: 0;
+  }
+
+  /* Sembunyikan menu default */
+  .nav-list {
+    display: none;
+    position: absolute;
+    top: 4rem;
+    right: 0;
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .nav-list ul {
+    flex-direction: column; /* ubah vertikal */
+    gap: 15px;
+  }
+
+  .nav-list.show {
+    display: block; /* tampilkan saat aktif */
+  }
+
+  /* Tampilkan tombol hamburger */
+  .hamburger {
+    display: flex;
+    width: 50px;
+  }
+
+  /* Sembunyikan tombol login sementara di HP */
+  .login-btn {
+    display: none;
+  }
+}
+
+/* === BREADCRUMB === */
+.breadcrumb {
+  padding: 100px 6% 20px;
+  font-size: 14px;
+}
+.breadcrumb a {
+  color: black;
+  text-decoration: none;
+}
+.breadcrumb span {
+  color: gray;
+}
+
+/* === PILIH JASA BOX === */
+.pilih-jasa-container {
+  padding: 0 6%;
+}
+.pilih-jasa-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pilih-jasa-box {
+  display: flex;
+  gap: 20px;
+  background: #f7f7f7;
+  border: 1px solid #aaa;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.left-box,
+.center-box,
+.right-box {
+  flex: 1;
+}
+
+.left-box label,
+.center-box label {
+  font-weight: 600;
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.jam-input input {
+  width: 40px;
+  text-align: center;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.gender-buttons button {
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 20px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.gender-buttons .active {
+  background: #016a3c;
+  color: white;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+/* === CENTER === */
+.center-box input[type='text'] {
+  width: 100%;
+  border: 1px solid #aaa;
+  height: 30px;
+  border-radius: 5px;
+  margin: 5px 0 10px;
+}
+.syarat {
+  font-size: 14px;
+}
+.submit-btn {
+  width: 100%;
+  background: #f35422;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  height: 35px;
+  margin: 10px 0;
+}
+.back-btn {
+  width: 100%;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  height: 35px;
+}
+
+/* === RIGHT BOX === */
+.right-box {
+  text-align: center;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.right-box img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* === BOTTOM BUTTONS === */
+.bottom-btn {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+.back-outline,
+.next-btn {
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid #016a3c;
+}
+.back-outline {
+  background: white;
+  color: #016a3c;
+}
+.next-btn {
+  background: #016a3c;
+  color: white;
+  border: none;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .pilih-jasa-box {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  }
+  .nav-menu.active {
+    display: flex;
+  }
+  .hamburger {
+    display: block;
+  }
+  .logout-btn {
+    display: none;
+  }
+}

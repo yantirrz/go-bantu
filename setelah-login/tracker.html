@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracker Rekan Jasa | Go Bantu</title>
+    <link rel="stylesheet" href="../style/tracker.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+        <header>
+      <nav>
+        <div class="nav-wrapper">
+          <!-- Logo kiri -->
+          <div class="logo-wrapper">
+            <img src="../assets/logo/logo.png" alt="logo Go Bantu" />
+            <h3>Go Bantu</h3>
+          </div>
+
+          <!-- Tombol hamburger (muncul di HP) -->
+          <div class="hamburger" id="hamburger">
+            <img src="../assets/logo/pajamas_hamburger.png" class="pajamas-hamburger" alt="" srcset="" />
+          </div>
+
+          <!-- Menu tengah -->
+          <div class="nav-list" id="nav-menu">
+            <ul>
+              <li><a href="index2.html">Beranda</a></li>
+              <li><a href="#tentang-kami">Tentang Kami</a></li>
+              <li><a href="layanan2.html">Layanan</a></li>
+              <li><a href="tracker.html">Tracker</a></li>
+              <li><a href="review.html">Review</a></li>
+              <li><a href="riwayat.html">Riwayat</a></li>
+            </ul>
+          </div>
+
+          <!-- Tombol login kanan -->
+          <button type="button" class="login-btn" onclick="window.location.href='../index.html'">Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+      <a href="#">Beranda</a> / <a href="#">Pilih layanan</a> / <a href="#">Pilih jasa</a> / <a href="#">Isi Biodata</a> /
+      <span>Tracker</span>
+    </section>
+
+    <!-- Main -->
+    <main class="tracker-container">
+      <h2>Tracker Rekan Jasa</h2>
+
+      <div class="tracker-content">
+        <div class="left-side">
+          <h3>Lokasi terbaru mitra</h3>
+          <div class="mitra-card">
+            <img src="assets/images/mitra.png" alt="Mitra" class="mitra-img" />
+            <div class="mitra-info">
+              <h4>SUPARNO</h4>
+              <p>Plat motor: B4123CY<br />Warna motor: Hitam</p>
+              <p class="star">★★★★★</p>
+              <span class="trusted">Mitra Terpercaya</span>
+              <p class="time">Perkiraan sampai: <span class="red">10 menit lagi</span></p>
+            </div>
+            <div class="job-info">
+              <img src="assets/images/hewan.png" alt="Jasa" />
+              <p>Mengubur hewan peliharaan<br />Total biaya: <b>Rp 20.000</b></p>
+              <span class="noncash">Bayar non tunai</span>
+            </div>
+          </div>
+
+           <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.519358245191!2d108.56064347479633!3d-7.175610670695753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f18f3fa56cf45%3A0x9cbb4af9f3b3cb73!2sGedung%20KORPRI%20Cirebon!5e0!3m2!1sid!2sid!4v1699444745863!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        <div class="chat-box">
+          <h3>Chat dengan mitra</h3>
+          <div class="chat-area">
+            <div class="msg right">Nnti kalo sudah sampai kabarin ya pak<span>20.00</span></div>
+            <div class="msg left">Siap bu<span>20.00</span></div>
+          </div>
+          <div class="chat-input">
+            <input type="text" placeholder="Ketikkan pesan..." />
+            <button>➤</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-btn">
+        <button class="back-outline">Kembali</button>
+        <button class="next-btn">Pesanan selesai</button>
+      </div>
+    </main>
+
+    <script>
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('nav-menu');
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('show');
+      });
+    </script>
+  </body>
+</html>

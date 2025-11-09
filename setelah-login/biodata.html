@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isi Biodata | Go Bantu</title>
+  <link rel="stylesheet" href="style/biodata.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo-wrapper">
+        <img src="assets/logo/logo.png" alt="Go Bantu logo" />
+        <h3>Go Bantu</h3>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="index2.html">Beranda</a></li>
+        <li><a href="index2.html">Tentang Kami</a></li>
+        <li><a href="layanan2.html">Layanan</a></li>
+        <li><a href="tracker.html">Tracker</a></li>
+        <li><a href="review.html">Review</a></li>
+        <li><a href="riwayat.html">Riwayat</a></li>
+      </ul>
+
+      <button class="logout-btn">Log Out</button>
+
+      <div class="hamburger" id="hamburger">☰</div>
+    </nav>
+  </header>
+
+  <!-- Breadcrumb -->
+  <section class="breadcrumb">
+    <a href="#">Beranda</a> / 
+    <a href="#">Pilih layanan</a> / 
+    <a href="#">Pilih jasa</a> / 
+    <span>Isi Biodata</span>
+  </section>
+
+  <!-- Main -->
+  <main class="biodata-container">
+    <h2>Silahkan isi alamat dan data diri</h2>
+
+    <div class="form-wrapper">
+      <!-- Kiri -->
+      <div class="left-form">
+        <label>Provinsi :</label><input type="text" />
+        <label>Kabupaten :</label><input type="text" />
+        <label>Desa :</label><input type="text" />
+        <label>Nama jalan :</label><input type="text" />
+        <label>No rumah :</label><input type="text" />
+        <label>No Telp :</label><input type="text" />
+      </div>
+
+      <!-- Kanan -->
+      <div class="right-form">
+        <label>Nama :</label><input type="text" />
+        <label>Umur :</label><input type="number" />
+        <label>Jenis kelamin :</label><input type="text" />
+        <button class="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <div class="bottom-btn">
+      <button class="back-outline">Kembali</button>
+      <button class="submit-btn">Submit</button>
+    </div>
+  </main>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.querySelector(".nav-menu");
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

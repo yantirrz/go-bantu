@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Go Bantu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../style/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav>
+        <div class="nav-wrapper">
+          <!-- Logo kiri -->
+          <div class="logo-wrapper">
+            <img src="../assets/logo/logo.png" alt="logo Go Bantu" />
+            <h3>Go Bantu</h3>
+          </div>
+
+          <!-- Tombol hamburger (muncul di HP) -->
+          <div class="hamburger" id="hamburger">
+            <img src="../assets/logo/pajamas_hamburger.png" class="pajamas-hamburger" alt="" srcset="" />
+          </div>
+
+          <!-- Menu tengah -->
+          <div class="nav-list" id="nav-menu">
+            <ul>
+              <li><a href="#">Beranda</a></li>
+              <li><a href="#tentang-kami">Tentang Kami</a></li>
+              <li><a href="layanan2.html">Layanan</a></li>
+              <li><a href="tracker.html">Tracker</a></li>
+              <li><a href="review.html">Review</a></li>
+              <li><a href="riwayat.html">Riwayat</a></li>
+            </ul>
+          </div>
+
+          <!-- Tombol login kanan -->
+          <button type="button" class="login-btn" onclick="window.location.href='../index.html'">Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero">
+        <div class="hero-description">
+          <h2>Anda Butuh Bantuan?</h2>
+          <h1>Kami Ada Untuk Anda</h1>
+          <p>
+            Butuh tenaga ekstra untuk pekerjaan apapun? Tim profesional kami siap membantu Anda kapan saja. Apapun kebutuhan Anda mulai dari angkat barang berat hingga tugas harian yang merepotkan. kami hadir sebagai solusi cepat dan andal
+            untuk semua urusan Anda.
+          </p>
+          <button type="button" class="see-button" onclick="window.location.href='layanan2.html'">Lihat layanan</button>
+        </div>
+        <div class="hero-pict">
+          <img src="../assets/photos/hero-pict.png" alt="" />
+        </div>
+      </section>
+      <!-- About we section -->
+      <section class="about-me" id="tentang-kami">
+        <h3>Tentang Kami</h3>
+        <div class="about-wrapper">
+          <div class="about-pict">
+            <img src="../assets/photos/model-gobantu.png" alt="" />
+          </div>
+          <div class="about-desc">
+            <p>
+              Go Bantu hadir untuk menjawab kebutuhan sehari-hari yang sering kali mendesak atau sulit dilakukan sendiri. Pengguna bisa dengan mudah memesan bantuan sesuai kebutuhan hanya melalui aplikasi, tanpa harus repot mencari orang
+              yang tepat secara manual. Semua mitra sudah terverifikasi, sehingga memberikan rasa aman dan kepastian bahwa tugas akan dikerjakan dengan baik.
+            </p>
+            <p>Fleksibilitas layanan GoBantu membuat pengguna bebas menentukan kebutuhan, baik untuk urusan rumah tangga, pekerjaan mendadak, maupun aktivitas personal yang membutuhkan dukungan ekstra.</p>
+          </div>
+        </div>
+      </section>
+      <section class="testimoni-container">
+        <!-- Card 1 -->
+        <div class="card green">
+          <img src="../assets/photos/yanti-chan.png" alt="Yanti Chan" class="profile-img" />
+          <div class="quote">“</div>
+          <h3>Yanti Chan</h3>
+          <p class="job">Pekerja kantoran</p>
+          <p class="text">Pelayanan nya bagus, mitra juga sangat ramah, next time akan pakai lagi jasanya</p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card orange">
+          <img src="../assets/photos/nashikun-antaba.png" alt="Nashikun Antaba" class="profile-img" />
+          <div class="quote">“</div>
+          <h3>Nashikun Antaba</h3>
+          <p class="job">Pekerja kantoran</p>
+          <p class="text">Pelayanan nya bagus, mitra juga sangat ramah, next time akan pakai lagi jasanya</p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card green">
+          <img src="../assets/photos/erica-ricardo.png" alt="Erica Ricardo" class="profile-img" />
+          <div class="quote">“</div>
+          <h3>Erica Ricardo</h3>
+          <p class="job">Ibu Rumah Tangga</p>
+          <p class="text">Pelayanan nya bagus, mitra juga sangat ramah, next time akan pakai lagi jasanya</p>
+          <div class="stars">★★★★★</div>
+        </div>
+      </section>
+
+      <!-- BAGIAN LAYANAN -->
+      <section class="layanan-section" id="layanan">
+        <!-- # Setiap layanan dibungkus oleh .layanan-card -->
+        <div class="layanan-card">
+          <img src="../assets/photos/mengubur-bangkai-hewan.png" alt="Mengubur bangkai hewan" />
+          <div class="layanan-info">
+            <h3>Mengubur bangkai hewan</h3>
+            <p>Bantu kamu untuk mengubur bangkai hewan.</p>
+            <p><strong>Start From</strong><br /><span class="harga">Rp 20.000,-</span></p>
+          </div>
+          <button class="pilih-btn">Pilih Jasa</button>
+        </div>
+
+        <div class="layanan-card">
+          <img src="../assets/photos/mengantar-menjemput.png" alt="Mengantar dan menjemput" />
+          <div class="layanan-info">
+            <h3>Mengantar dan menjemput</h3>
+            <p>Mengantar kamu dan menjemput kamu dengan aman.</p>
+            <p><strong>Start From</strong><br /><span class="harga">Rp 20.000,-</span></p>
+          </div>
+          <button class="pilih-btn">Pilih Jasa</button>
+        </div>
+
+        <div class="layanan-card">
+          <img src="../assets/photos/mengangkut-barang.png" alt="Mengangkut barang" />
+          <div class="layanan-info">
+            <h3>Mengangkut barang</h3>
+            <p>Pindahan? Tenang ada mitra kami yang siap membantu.</p>
+            <p><strong>Start From</strong><br /><span class="harga">Rp 20.000,-</span></p>
+          </div>
+          <button class="pilih-btn">Pilih Jasa</button>
+        </div>
+
+        <div class="layanan-card">
+          <img src="../assets/photos/memperbaiki-elektronik.png" alt="Memperbaiki elektronik" />
+          <div class="layanan-info">
+            <h3>Memperbaiki elektronik yang rusak</h3>
+            <p>Bingung harus service dimana? Mitra kami siap membantu.</p>
+            <p><strong>Start From</strong><br /><span class="harga">Rp 20.000,-</span></p>
+          </div>
+          <button class="pilih-btn">Pilih Jasa</button>
+        </div>
+
+        <a href="#" class="btn-lainnya">Jasa Lainnya →</a>
+      </section>
+
+      <!-- INFORMASI LEBIH LANJUT -->
+      <section class="info-section" id="kontak">
+        <div class="info-text">
+          <h2>Butuh Bantuan atau Informasi Lebih Lanjut?</h2>
+          <p>
+            GoBantu hadir untuk menjawab kebutuhan sehari-hari yang sering kali mendesak atau sulit dilakukan sendiri. Semua mitra sudah terverifikasi sehingga pengguna merasa aman, nyaman, dan terbantu dengan cepat. Pesan bantuan hanya
+            lewat aplikasi tanpa perlu repot mencari orang secara manual. Proses pemesanan praktis dalam hitungan menit.Kamu bisa menghubungi kami melalui media sosial atau WhatsApp di bawah ini.
+          </p>
+          <div class="info-icons">
+            <img src="../assets/logo/instagram.png" alt="Instagram" />
+            <p>gobantu_official</p>
+            <img src="../assets/logo/whatsapp.png" alt="WhatsApp" />
+            <p>089746386432</p>
+          </div>
+        </div>
+        <div class="info-img">
+          <img src="../assets/photos/more-info.png" alt="Customer Service" />
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="footer-container">
+          <!-- Bagian kiri: logo dan nama -->
+          <div class="footer-left">
+            <div class="footer-logo">
+              <img src="../assets/logo/logo.png" alt="GoBantu" />
+              <h3>Go Bantu</h3>
+            </div>
+            <p>© 2025 GoBantu. All rights reserved.</p>
+          </div>
+
+          <!-- Bagian kanan: navigasi dan sosial media -->
+          <div class="footer-right">
+            <div class="footer-column">
+              <h4>Navigasi</h4>
+              <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Layanan</a></li>
+                <li><a href="#">Tentang Kami</a></li>
+                <li><a href="#">Kontak</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>Ikuti Kami</h4>
+              <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">TikTok</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('nav-menu');
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('show');
+      });
+    </script>
+  </body>
+</html>

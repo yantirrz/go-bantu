@@ -1,0 +1,719 @@
+body {
+  font-family: Poppins;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+nav {
+  background-color: yellow;
+  height: 4rem;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2); /* transparan 20% */
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+.nav-wrapper {
+  width: 90%;
+  height: 4rem;
+  margin: auto;
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  justify-content: space-between; /* bagi ruang kiri - tengah - kanan */
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-wrapper img {
+  width: 50px;
+  height: 50px;
+}
+.nav-list {
+  background-color: #f5f5f5;
+  padding: 5px 15px;
+  border-radius: 30px;
+}
+
+.nav-list ul {
+  list-style: none; /* Hilangkan bullets */
+  margin: 0; /* Hilangkan jarak default */
+  padding: 0; /* Hilangkan padding bawaan */
+  display: flex; /*  supaya menu sejajar horizontal */
+  gap: 20px; /* jarak antar menu */
+}
+
+.nav-list a {
+  text-decoration: none; /* Hilangkan garis bawah */
+  color: black; /* Warna teks */
+}
+
+/* button */
+button {
+  width: 152px;
+  height: 42px;
+  background-color: black;
+  color: white;
+  border: none; /* hilangkan garis tepi default */
+  border-radius: 30px; /* sudut agak tumpul */
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer; /* ubah kursor jadi tangan */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* ========== RESPONSIVE NAVBAR ========== */
+
+/* Tombol hamburger (disembunyikan di desktop) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Aktifkan animasi hamburger jadi X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ----------- UNTUK TABLET & HP ----------- */
+@media (max-width: 768px) {
+  .nav-wrapper {
+    gap: 0;
+  }
+
+  /* Sembunyikan menu default */
+  .nav-list {
+    display: none;
+    position: absolute;
+    top: 4rem;
+    right: 0;
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .nav-list ul {
+    flex-direction: column; /* ubah vertikal */
+    gap: 15px;
+  }
+
+  .nav-list.show {
+    display: block; /* tampilkan saat aktif */
+  }
+
+  /* Tampilkan tombol hamburger */
+  .hamburger {
+    display: flex;
+    width: 50px;
+  }
+
+  /* Sembunyikan tombol login sementara di HP */
+  .login-btn {
+    display: none;
+  }
+}
+
+/* ----------- UNTUK TABLET & HP ----------- */
+@media (max-width: 768px) {
+  .nav-wrapper {
+    gap: 0;
+  }
+
+  /* Sembunyikan menu default */
+  .nav-list {
+    display: none;
+    position: absolute;
+    top: 4rem;
+    right: 0;
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .nav-list ul {
+    flex-direction: column; /* ubah vertikal */
+    gap: 15px;
+  }
+
+  .nav-list.show {
+    display: block; /* tampilkan saat aktif */
+  }
+
+  /* Tampilkan tombol hamburger */
+  .hamburger {
+    display: flex;
+    width: 50px;
+  }
+
+  /* Sembunyikan tombol login sementara di HP */
+  .login-btn {
+    display: none;
+  }
+}
+
+/* hero section */
+
+.hero {
+  width: 90%;
+  margin: auto;
+  height: 700px;
+  background-color: white;
+  padding-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero-description h1,
+.hero-description h2,
+.hero-description p {
+  margin-top: 0; /* hindari jarak ekstra */
+}
+.hero-description h2 {
+  font-size: 40px;
+}
+
+.hero-description h1 {
+  background: linear-gradient(90deg, #f35422, #ff8000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 60px;
+}
+
+.hero-description p {
+  width: 1055px;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  padding: 20px 90px;
+}
+
+.hero-description {
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  gap: 0;
+  padding-top: 0;
+}
+
+.hero-pict img {
+  width: 1200px;
+  height: 700px;
+}
+
+.hero-pict {
+  margin-top: 0;
+}
+
+.see-button {
+  background-color: #f35422;
+  box-shadow: 0 4px 8px rgba(243, 84, 34, 0.5);
+  margin: auto;
+}
+
+/* bagian about us */
+
+.about-me h3 {
+  width: 90%;
+  height: 50px;
+  margin: auto;
+  margin-top: 300px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.about-wrapper {
+  height: 400px;
+  width: 90%;
+  display: flex;
+  margin: auto;
+  display: flex;
+  align-items: center;
+}
+
+.about-pict img {
+  height: 400px;
+  width: 400px;
+}
+
+/* bagian testimoni */
+/* Container utama untuk semua card */
+.testimoni-container {
+  display: flex; /* # Agar card sejajar horizontal */
+  justify-content: center; /* # Posisikan card di tengah */
+  align-items: flex-start; /* # Atur posisi vertikal card */
+  gap: 2rem; /* # Jarak antar card */
+  flex-wrap: wrap; /* # Supaya responsif saat layar kecil */
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Card umum */
+.card {
+  position: relative; /* # Untuk memposisikan elemen anak secara absolut (foto) */
+  width: 320px;
+  padding: 3rem 1.5rem 2rem;
+  border-radius: 16px; /* # Sudut tumpul */
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card.green {
+  background-color: #0a713c;
+}
+
+.card.orange {
+  background-color: #ff8000;
+}
+
+/* Foto profil bundar di atas card */
+.profile-img {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Ikon kutipan */
+.quote {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: white;
+  color: #f35422;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  font-size: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Georgia', serif;
+}
+
+/* Nama dan pekerjaan */
+.card h3 {
+  margin-top: 50px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.job {
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+/* Isi testimoni */
+.text {
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Bintang rating */
+.stars {
+  font-size: 1.5rem;
+  color: white;
+  letter-spacing: 4px;
+}
+
+/* Bagian layanan */
+.layanan-section {
+  padding: 40px 80px;
+}
+
+.layanan-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  color: #000;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  overflow: hidden;
+  justify-content: space-between;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.layanan-card img {
+  width: 220px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 10px;
+}
+
+.layanan-info {
+  flex: 1;
+  padding: 20px;
+}
+
+.layanan-info h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.layanan-info p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.layanan-info .harga {
+  color: #00b050;
+  font-weight: 600;
+}
+
+.pilih-btn {
+  background-color: #f35422;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-right: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.pilih-btn:hover {
+  background-color: #ff692f;
+}
+
+.btn-lainnya {
+  display: block;
+  margin-left: auto;
+  background-color: #006d3b;
+  color: #fff;
+  width: fit-content;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+/* Informasi lebih lanjut */
+.info-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background-color: #fff;
+  color: #000;
+}
+
+.info-text {
+  max-width: 50%;
+}
+
+.info-text h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.info-text p {
+  margin-bottom: 20px;
+}
+
+.info-icons {
+  display: flex;
+  width: 600px;
+  align-items: center;
+}
+
+.info-icons img {
+  width: 35px;
+  height: 35px;
+  margin-right: 15px;
+  cursor: pointer;
+  display: flex;
+}
+
+.info-img img {
+  width: 280px;
+  border-radius: 15px;
+}
+
+/* Footer */
+footer {
+  background-color: #000; /* # warna latar hitam */
+  color: #fff; /* # teks putih */
+  padding: 60px 100px; /* # ruang dalam atas-bawah dan kiri-kanan */
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex; /* # sejajarkan konten kiri & kanan */
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; /* # agar tetap rapi di layar kecil */
+}
+
+/* Bagian kiri */
+.footer-left {
+  max-width: 40%;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo img {
+  width: 35px;
+  height: 35px;
+}
+
+.footer-logo h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.footer-left p {
+  margin-top: 10px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* Bagian kanan */
+.footer-right {
+  display: flex;
+  gap: 80px; /* # jarak antar kolom */
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 6px;
+}
+
+.footer-column a {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #f35422; /* # efek hover warna oranye */
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* ---------- UNTUK TABLET (max-width: 992px) ---------- */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    height: auto;
+    padding: 100px 20px;
+  }
+
+  .hero-description p {
+    width: 100%;
+    padding: 0;
+  }
+
+  .hero-pict img {
+    width: 100%;
+    height: auto;
+  }
+
+  .about-wrapper {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .about-desc p{
+    text-align: center;
+  }
+
+  .about-pict img {
+    width: 300px;
+    height: auto;
+  }
+
+  .layanan-section {
+    padding: 30px;
+  }
+
+  .layanan-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .layanan-card img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .info-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 30px;
+  }
+
+  .info-text {
+    max-width: 100%;
+  }
+
+  .info-icons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  footer {
+    padding: 40px 30px;
+  }
+
+  .footer-right {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .footer-left {
+    max-width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+}
+
+/* ---------- UNTUK HP (max-width: 600px) ---------- */
+@media (max-width: 600px) {
+  .nav-wrapper {
+    width: 90%;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+
+  .hero-description h1 {
+    font-size: 36px;
+  }
+
+  .hero-description h2 {
+    font-size: 26px;
+  }
+
+  .hero-description p {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .see-button {
+    width: 70%;
+  }
+
+  .about-me h3 {
+    font-size: 24px;
+    margin-top: 0;
+    
+  }
+
+  .about-pict img {
+    width: 80%;
+  }
+
+  .testimoni-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .layanan-section {
+    padding: 20px;
+  }
+
+  .layanan-card {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .layanan-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .info-section {
+    flex-direction: column;
+    padding: 30px 15px;
+  }
+
+  .info-icons {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .info-img img {
+    width: 80%;
+    height: auto;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-right {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 4px;
+  }
+}
